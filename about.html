@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lumière — About Us</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap"
+    rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,400&family=Jost:wght@300;400;500;600&family=Italiana&display=swap"
+    rel="stylesheet">
+    <link rel="stylesheet" href="Styles/About.css">
+</head>
+<body>
+  <!-- CURSOR -->
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- TOAST CONTAINER -->
+  <div id="toast-container"></div>
+
+  <nav id="navbar">
+    <img src="Assets/AURA LOGO (1).png" alt="" class="logo">
+    <ul class="nav-links">
+      <li><a href="index.html"><span>Home</span></a></li>
+      <li><a href="about.html" class="active"><span>About</span>
+          <div class="nav-active-dot"></div>
+        </a></li>
+      <li><a href="products.html"><span>Products</span></a></li>
+      <li><a href="Blog.html"><span>Blog</span></a></li>
+      <li><a href="contact.html"><span>Contact</span></a></li>
+      <li><a href="Order Process.html"><span>Order</span></a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="nav-icon-btn" onclick="showToast('❤️ Saved to wishlist!')">🤍</button>
+      <button class="nav-icon-btn">🛒</button>
+      <a href="Order Process.html" class="nav-cta"><span>Shop Now</span></a>
+    </div>
+  </nav>
+
+
+  <!-- HERO -->
+  <section class="hero">
+
+    <!-- LEFT: Text -->
+    <div class="hero-left">
+      <div class="hero-content">
+        <p class="hero-eyebrow">Est. 2018 · Paris × Seoul</p>
+        <h1 class="hero-title">
+          Redefining<br>
+          <em>Glow.</em>
+        </h1>
+        <p class="hero-subtitle">Where science meets the art of self-care. Crafted for skin that deserves nothing less
+          than extraordinary.</p>
+        <div class="hero-actions">
+          <a href="#" class="hero-btn-primary">
+            Our Story
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+              <path d="M2 7H12M8 3L12 7L8 11" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </a>
+          <a href="#" class="hero-btn-secondary">
+            Shop Now
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+              <path d="M2 7H10M7 4L10 7L7 10" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <div class="hero-stat-num">98%</div>
+            <div class="hero-stat-label">Visible results in 28 days</div>
+          </div>
+          <div>
+            <div class="hero-stat-num">12+</div>
+            <div class="hero-stat-label">Botanicals per formula</div>
+          </div>
+          <div>
+            <div class="hero-stat-num">0</div>
+            <div class="hero-stat-label">Harmful chemicals</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-scroll">
+        <div class="scroll-line"></div>
+        <span>Scroll</span>
+      </div>
+    </div>
+
+    <!-- RIGHT: Visual -->
+    <div class="hero-right">
+      <div class="hero-circle-deco"></div>
+      <div class="hero-circle-deco-2"></div>
+
+      <div class="hero-badge badge-1">
+        <div class="hero-badge-dot"
+          style="background:var(--gold);box-shadow:0 0 0 3px rgba(212,169,106,0.2);animation:badgePulse 2s ease infinite;">
+        </div>
+        Clinically Tested
+      </div>
+      <div class="hero-badge badge-2">
+        <div class="hero-badge-dot"
+          style="background:var(--pink-500);box-shadow:0 0 0 3px rgba(232,67,122,0.15);animation:badgePulse 2.4s ease infinite;">
+        </div>
+        100% Clean Ingredients
+      </div>
+      <div class="hero-badge badge-3">
+        <div class="hero-badge-dot"
+          style="background:var(--mauve);box-shadow:0 0 0 3px rgba(125,79,107,0.15);animation:badgePulse 2.2s ease infinite 0.6s;">
+        </div>
+        Cruelty Free
+      </div>
+
+      <div class="hero-product-wrap">
+        <div class="hero-product-frame">
+
+          <!-- ============================================
+             👇 APNI IMAGE YAHAN LAGAEIN
+             src="your-image.jpg" mein apni file ka
+             naam ya URL likh dein — bas itna kaam hai!
+             ============================================ -->
+          <img src="assets/7_68efd60a-3355-4fce-971a-de133b1e0fe7_2048x_png.webp" alt="Product"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            style="width:100%; height:100%; object-fit:cover; border-radius:inherit; display:block;" />
+
+          <!-- Placeholder — jab tak image nahi lagate tab yeh dikhta hai -->
+          <div
+            style="display:none; width:100%; height:100%; align-items:center; justify-content:center; flex-direction:column; gap:0.6rem; color:rgba(125,79,107,0.6); font-family:'DM Sans',sans-serif; font-size:0.8rem; text-align:center; padding:1rem;">
+            <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+              <rect x="3" y="3" width="30" height="30" rx="6" stroke="rgba(125,79,107,0.4)" stroke-width="1.5"
+                stroke-dasharray="4 3" />
+              <path d="M12 24l4-5 3 3.5 2.5-3L27 24H12z" fill="rgba(212,169,106,0.45)" />
+              <circle cx="14" cy="14" r="2.5" fill="rgba(212,169,106,0.45)" />
+            </svg>
+            <span>src="your-image.jpg"<br>mein apni image lagaein</span>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="hero-petal"
+        style="width:14px;height:20px;background:rgba(255,173,210,0.55);left:15%;animation-duration:7s;animation-delay:0s;top:-30px;">
+      </div>
+      <div class="hero-petal"
+        style="width:10px;height:16px;background:rgba(255,133,184,0.45);left:35%;animation-duration:9s;animation-delay:1.5s;top:-30px;">
+      </div>
+      <div class="hero-petal"
+        style="width:16px;height:22px;background:rgba(255,213,184,0.5);left:65%;animation-duration:8s;animation-delay:3s;top:-30px;">
+      </div>
+      <div class="hero-petal"
+        style="width:12px;height:18px;background:rgba(212,169,106,0.4);left:80%;animation-duration:10s;animation-delay:0.8s;top:-30px;">
+      </div>
+      <div class="hero-petal"
+        style="width:9px;height:14px;background:rgba(255,173,210,0.5);left:50%;animation-duration:6.5s;animation-delay:2s;top:-30px;">
+      </div>
+    </div>
+
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- STORY -->
+  <section class="story">
+    <div class="container">
+      <div class="story-grid">
+        <div class="story-image-wrap reveal">
+          <div class="story-img-frame">
+            <!-- ============================================
+               👇 OUR STORY — APNI IMAGE YAHAN LAGAEIN
+               src="story-image.jpg" badal dein
+               ============================================ -->
+            <img src="assets/free-photo-of-display-of-skincare-products.jpeg" alt="Our Story"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+              style="width:100%; height:100%; object-fit:cover; display:block;" />
+            <div
+              style="display:none; width:100%; height:100%; align-items:center; justify-content:center; flex-direction:column; gap:0.6rem; background:linear-gradient(160deg,var(--blush),var(--peach)); color:rgba(125,79,107,0.6); font-family:'DM Sans',sans-serif; font-size:0.8rem; text-align:center; padding:1rem;">
+              <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                <rect x="3" y="3" width="30" height="30" rx="6" stroke="rgba(125,79,107,0.4)" stroke-width="1.5"
+                  stroke-dasharray="4 3" />
+                <path d="M12 24l4-5 3 3.5 2.5-3L27 24H12z" fill="rgba(212,169,106,0.45)" />
+                <circle cx="14" cy="14" r="2.5" fill="rgba(212,169,106,0.45)" />
+              </svg>
+              <span>src="story-image.jpg"<br>mein apni image lagaein</span>
+            </div>
+          </div>
+          <div class="story-accent-card">
+            <div class="number">12+</div>
+            <div class="label">Botanicals per formula</div>
+          </div>
+        </div>
+
+        <div class="story-text">
+          <p class="section-eyebrow reveal reveal-delay-1">Our Story</p>
+          <h2 class="section-title reveal reveal-delay-2">Born from a <mark>belief</mark> in skin's true potential</h2>
+          <div class="section-body">
+            <p class="reveal reveal-delay-3">Lumière was born in the quiet hours of a Parisian laboratory, where our
+              founder — a biochemist who grew up learning herbal medicine — refused to choose between efficacy and
+              purity.</p>
+            <p class="reveal reveal-delay-4">Every serum, every ritual begins with a question: <span
+                class="highlight-line">what does skin truly need?</span> The answer, we discovered, is always somewhere
+              between nature and science.</p>
+            <p class="reveal reveal-delay-4" style="transition-delay: 0.58s;">Today, six years on, our formulas carry
+              over 12 active botanicals alongside clinically-validated actives — because we believe in both.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- VALUES -->
+  <section class="values">
+    <div class="container">
+      <div class="values-header">
+        <p class="section-eyebrow reveal">Our Philosophy</p>
+        <h2 class="section-title reveal reveal-delay-1">Three truths we <mark>never</mark> compromise</h2>
+      </div>
+      <div class="values-grid">
+
+        <div class="value-card reveal reveal-delay-1">
+          <div class="value-icon">
+            <svg viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M13 3C8.58 3 5 6.58 5 11c0 3.54 2.2 6.57 5.33 7.74L13 23l2.67-4.26C18.8 17.57 21 14.54 21 11c0-4.42-3.58-8-8-8z"
+                fill="rgba(232,67,122,0.25)" stroke="#e8437a" stroke-width="1.3" stroke-linejoin="round" />
+              <circle cx="13" cy="11" r="3" fill="rgba(212,169,106,0.4)" stroke="#d4a96a" stroke-width="1.2" />
+            </svg>
+          </div>
+          <h3 class="value-title">Botanical Purity</h3>
+          <p class="value-desc">Every ingredient is sourced with intention. No compromise on origin, potency, or ethical
+            sourcing — ever. Our supply chain is transparent from seed to serum.</p>
+        </div>
+
+        <div class="value-card reveal reveal-delay-2">
+          <div class="value-icon">
+            <svg viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6 20 L13 4 L20 20" stroke="#e8437a" stroke-width="1.4" stroke-linecap="round"
+                stroke-linejoin="round" fill="none" />
+              <path d="M8.5 15 H17.5" stroke="#d4a96a" stroke-width="1.2" stroke-linecap="round" />
+              <circle cx="13" cy="4" r="2" fill="rgba(212,169,106,0.4)" stroke="#d4a96a" stroke-width="1.2" />
+            </svg>
+          </div>
+          <h3 class="value-title">Clinical Precision</h3>
+          <p class="value-desc">Beautifully crafted formulas backed by dermatological testing. Each active is dosed at
+            concentrations proven to deliver visible results within weeks — not months.</p>
+        </div>
+
+        <div class="value-card reveal reveal-delay-3">
+          <div class="value-icon">
+            <svg viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="13" cy="13" r="9" stroke="#e8437a" stroke-width="1.3" fill="rgba(232,67,122,0.08)" />
+              <path d="M9 13 L11.5 15.5 L17 10" stroke="#d4a96a" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round" fill="none" />
+            </svg>
+          </div>
+          <h3 class="value-title">Conscious Beauty</h3>
+          <p class="value-desc">Zero plastic in our primary packaging. Carbon-neutral since 2022. Cruelty-free across
+            every supply chain tier. Beautiful skin shouldn't cost the earth.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- SCIENCE -->
+  <section class="science">
+    <div class="container">
+      <div class="science-grid">
+        <div class="science-text-col">
+          <p class="section-eyebrow reveal">The Science</p>
+          <h2 class="section-title reveal reveal-delay-1">From lab to <mark>ritual</mark>, every drop is designed</h2>
+          <p class="section-body reveal reveal-delay-2">Our formulation process is as deliberate as it is meticulous.
+            Five distinct stages transform raw botanicals into the lightweight, skin-loving textures you know.</p>
+
+          <div class="process-steps">
+            <div class="process-step reveal reveal-delay-2">
+              <span class="step-num">01</span>
+              <div class="step-content">
+                <div class="step-title">Botanical Extraction</div>
+                <div class="step-desc">Cold-process extraction preserves active phytocompounds at peak potency, never
+                  exceeding 38°C.</div>
+              </div>
+            </div>
+            <div class="process-step reveal reveal-delay-3">
+              <span class="step-num">02</span>
+              <div class="step-content">
+                <div class="step-title">Bioavailability Engineering</div>
+                <div class="step-desc">Encapsulation technology ensures actives penetrate to the dermis, not just sit on
+                  the surface.</div>
+              </div>
+            </div>
+            <div class="process-step reveal" style="transition-delay: 0.42s;">
+              <span class="step-num">03</span>
+              <div class="step-content">
+                <div class="step-title">Clinical Validation</div>
+                <div class="step-desc">Every formula completes an independent 12-week clinical trial before entering
+                  your routine.</div>
+              </div>
+            </div>
+            <div class="process-step reveal" style="transition-delay: 0.54s;">
+              <span class="step-num">04</span>
+              <div class="step-content">
+                <div class="step-title">Sensory Refinement</div>
+                <div class="step-desc">Texture, scent, and feel are perfected in 200+ iterations. Because luxury is in
+                  the details.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="science-img-wrap">
+          <div class="floating-img reveal reveal-delay-2">
+            <div class="science-img-frame">
+              <!-- ============================================
+                 👇 THE SCIENCE — APNI IMAGE YAHAN LAGAEIN
+                 src="science-image.jpg" badal dein
+                 ============================================ -->
+              <img src="assets/img 3.png" alt="The Science"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                style="width:100%; height:100%; object-fit:cover; display:block;" />
+              <div
+                style="display:none; width:100%; height:100%; align-items:center; justify-content:center; flex-direction:column; gap:0.6rem; background:linear-gradient(150deg,var(--blush),var(--gold-light)); color:rgba(125,79,107,0.6); font-family:'DM Sans',sans-serif; font-size:0.8rem; text-align:center; padding:1rem;">
+                <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                  <rect x="3" y="3" width="30" height="30" rx="6" stroke="rgba(125,79,107,0.4)" stroke-width="1.5"
+                    stroke-dasharray="4 3" />
+                  <path d="M12 24l4-5 3 3.5 2.5-3L27 24H12z" fill="rgba(212,169,106,0.45)" />
+                  <circle cx="14" cy="14" r="2.5" fill="rgba(212,169,106,0.45)" />
+                </svg>
+                <span>src="science-image.jpg"<br>mein apni image lagaein</span>
+              </div>
+            </div>
+            <div class="science-badge">
+              <div class="badge-dot"></div>
+              <span class="badge-text">Dermatologically tested</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- TEAM STRIP -->
+  <section class="team-strip">
+    <div class="container">
+      <div class="team-header">
+        <p class="section-eyebrow reveal">The Minds Behind Lumière</p>
+        <h2 class="section-title reveal reveal-delay-1">Formulated by <mark>obsessives</mark></h2>
+      </div>
+    </div>
+    <div style="overflow: hidden; padding: 0 0 1rem;">
+      <div class="team-track">
+        <!-- Cards × 2 for seamless loop -->
+        <div class="team-card">
+          <div class="team-avatar" style="background: var(--blush);">SC</div>
+          <div class="team-name">Sophie Chen</div>
+          <div class="team-role">Chief Formulator</div>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar" style="background: var(--gold-light);">MR</div>
+          <div class="team-name">Marc Renault</div>
+          <div class="team-role">Head of Botanicals</div>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar" style="background: var(--pink-100);">AK</div>
+          <div class="team-name">Aisha Kim</div>
+          <div class="team-role">Clinical Research</div>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar" style="background: var(--blush);">LP</div>
+          <div class="team-name">Lena Park</div>
+          <div class="team-role">Sustainability Lead</div>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar" style="background: var(--gold-light);">JB</div>
+          <div class="team-name">Jules Bernard</div>
+          <div class="team-role">Sensory Design</div>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar" style="background: var(--pink-100);">TN</div>
+          <div class="team-name">Tara Nair</div>
+          <div class="team-role">Dermatology Advisor</div>
+        </div>
+        <!-- duplicate for loop -->
+        <div class="team-card">
+          <div class="team-avatar" style="background: var(--blush);">SC</div>
+          <div class="team-name">Sophie Chen</div>
+          <div class="team-role">Chief Formulator</div>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar" style="background: var(--gold-light);">MR</div>
+          <div class="team-name">Marc Renault</div>
+          <div class="team-role">Head of Botanicals</div>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar" style="background: var(--pink-100);">AK</div>
+          <div class="team-name">Aisha Kim</div>
+          <div class="team-role">Clinical Research</div>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar" style="background: var(--blush);">LP</div>
+          <div class="team-name">Lena Park</div>
+          <div class="team-role">Sustainability Lead</div>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar" style="background: var(--gold-light);">JB</div>
+          <div class="team-name">Jules Bernard</div>
+          <div class="team-role">Sensory Design</div>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar" style="background: var(--pink-100);">TN</div>
+          <div class="team-name">Tara Nair</div>
+          <div class="team-role">Dermatology Advisor</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="cta-bg"></div>
+    <div class="container cta-content">
+      <p class="section-eyebrow reveal">Be Part of Something Beautiful</p>
+      <h2 class="cta-title reveal reveal-delay-1">Join Our <em>Journey</em></h2>
+      <p class="cta-sub reveal reveal-delay-2">First access to new formulas, behind-the-scenes rituals, and a community
+        that believes beauty is a practice — not a performance.</p>
+      <a href="#" class="cta-btn reveal reveal-delay-3">
+        Join Our Journey
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+          <path d="M3 8H13M9 4L13 8L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+            stroke-linejoin="round" />
+        </svg>
+      </a>
+      <div class="cta-social reveal" style="transition-delay: 0.5s;">
+        <a href="#" class="cta-social-link" aria-label="Instagram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+            stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+          </svg>
+        </a>
+        <a href="#" class="cta-social-link" aria-label="Pinterest">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path
+              d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.65 7.86 6.39 9.29-.09-.78-.17-1.98.04-2.83.18-.73 1.22-5.17 1.22-5.17s-.31-.63-.31-1.56c0-1.46.85-2.55 1.9-2.55.9 0 1.33.67 1.33 1.48 0 .9-.57 2.25-.87 3.5-.25 1.04.52 1.89 1.54 1.89 1.85 0 3.1-2.35 3.1-5.13 0-2.12-1.43-3.6-3.47-3.6-2.36 0-3.75 1.77-3.75 3.6 0 .71.27 1.48.61 1.9.07.08.08.15.06.23-.06.26-.2.83-.23.94-.04.15-.13.18-.3.11-1.12-.52-1.82-2.17-1.82-3.49 0-2.84 2.06-5.45 5.95-5.45 3.12 0 5.55 2.22 5.55 5.19 0 3.1-1.95 5.59-4.66 5.59-.91 0-1.77-.47-2.06-1.03l-.56 2.08c-.2.78-.75 1.75-1.12 2.35.84.26 1.74.4 2.66.4 5.52 0 10-4.48 10-10S17.52 2 12 2z" />
+          </svg>
+        </a>
+        <a href="#" class="cta-social-link" aria-label="TikTok">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-top">
+      <div class="footer-top-inner">
+        <div>
+          <img src="Assets/AURA LOGO (1).png" width="200px" alt="" class="logo">
+          <p class="footer-desc">Crafting botanical science to reveal your skin's natural luminosity. Where dermatology
+            meets artistry — because your skin deserves both.</p>
+          <div class="footer-socials">
+            <button class="footer-social-btn" title="Instagram"
+              onclick="showToast('Follow us on Instagram!')">📷</button>
+            <button class="footer-social-btn" title="TikTok" onclick="showToast('Follow us on TikTok!')">🎵</button>
+            <button class="footer-social-btn" title="Twitter" onclick="showToast('Follow us on Twitter!')">🐦</button>
+            <button class="footer-social-btn" title="Facebook" onclick="showToast('Follow us on Facebook!')">📘</button>
+            <button class="footer-social-btn" title="YouTube" onclick="showToast('Subscribe on YouTube!')">▶️</button>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title">Shop</div>
+          <ul class="footer-links-list">
+            <li><a href="products.html"><span class="fl-icon">›</span>All Products</a></li>
+            <li><a href="products.html"><span class="fl-icon">›</span>New Arrivals</a></li>
+            <li><a href="products.html"><span class="fl-icon">›</span>Best Sellers</a></li>
+            <li><a href="products.html"><span class="fl-icon">›</span>Face Care</a></li>
+            <li><a href="products.html"><span class="fl-icon">›</span>Hair Care</a></li>
+            <li><a href="products.html"><span class="fl-icon">›</span>Fragrance</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Help &amp; Info</div>
+          <ul class="footer-links-list">
+            <li><a href="about.html"><span class="fl-icon">›</span>About Us</a></li>
+            <li><a href="products.html"><span class="fl-icon">›</span>Our Ingredients</a></li>
+            <li><a href="Order Process.html"><span class="fl-icon">›</span>Track Your Order</a></li>
+            <li><a href="Blog.html"><span class="fl-icon">›</span>All Articles</a></li>
+            <li><a href="index.html"><span class="fl-icon">›</span>Skincare</a></li>
+            <li><a href="products.html"><span class="fl-icon">›</span>Ingredients</a></li>
+            <li><a href="Blog.html"><span class="fl-icon">›</span>Treatments</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Contact Us</div>
+          <div class="footer-contact-item"><span class="fi-icon">📍</span><span>123 Glow Street, Beauty
+              District,<br>Karachi, Pakistan</span></div>
+          <div class="footer-contact-item"><span class="fi-icon">📞</span><a href="tel:+92300000000">+92 300 000
+              0000</a></div>
+          <div class="footer-contact-item"><span class="fi-icon">✉️</span><a
+              href="mailto:hello@auraessence.pk">hello@auraessencepk</a></div>
+          <div class="footer-contact-item"><span class="fi-icon">🕐</span><span>Mon – Sat: 9am – 6pm PKT</span></div>
+          <div style="margin-top:20px">
+            <div class="footer-col-title">The Glow Journal</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-bottom-inner">
+        <div class="footer-copy">© 2026 Aura Essence. All Rights Reserved.</div>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+          <a href="#">Sitemap</a>
+        </div>
+        <div class="footer-made">Designed by Alina Goli</div>
+      </div>
+    </div>
+  </footer>
+  <script>
+
+    /* ═══ TOAST NOTIFICATIONS ═══ */
+    // Needed because the HTML uses onclick="showToast('...')"
+    function showToast(msg) {
+      const c = document.getElementById('toast-container');
+      const t = document.createElement('div');
+      t.className = 'toast';
+      t.innerHTML = `<span>${msg}</span>`;
+      c.appendChild(t);
+      setTimeout(() => {
+        t.style.animation = 'toastOut .35s var(--spring) forwards';
+        setTimeout(() => t.remove(), 350);
+      }, 2800);
+    }
+
+    /* ═══ NAV SCROLL EFFECTS ═══ */
+    window.addEventListener('scroll', () => {
+      const s = window.scrollY;
+      // Adds background when scrolled past 40px
+      document.getElementById('navbar').classList.toggle('scrolled', s > 40);
+    });
+
+    /* ═══ HAMBURGER MENU ═══ */
+    // ⚠️ NOTE: Your HTML uses class="nav-links", but your original JS had ".navlinks". 
+    // I've fixed the selector here so it actually works.
+    const hamburger = document.querySelector('.hamburger');
+    const navlinks = document.querySelector('.nav-links');
+
+    if (hamburger && navlinks) {
+      hamburger.addEventListener('click', () => {
+        hamburger.classList.toggle('open');
+        navlinks.classList.toggle('open');
+      });
+      navlinks.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          hamburger.classList.remove('open');
+          navlinks.classList.remove('open');
+        });
+      });
+    }
+    // Intersection Observer for scroll reveals
+    const reveals = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+    reveals.forEach(el => observer.observe(el));
+
+
+    // ═══════════════════════════════════════════════
+    //  TOAST
+    // ═══════════════════════════════════════════════
+    // function showToast(icon, msg) {
+    //   const container = document.getElementById('toast-container');
+    //   const toast = document.createElement('div');
+    //   toast.className = 'toast';
+    //   toast.innerHTML = `<span class="toast-icon">${icon}</span>${msg}`;
+    //   container.appendChild(toast);a
+    //   setTimeout(() => { toast.style.animation = 'toastOut 0.35s var(--spring) forwards'; setTimeout(() => toast.remove(), 350); }, 2800);
+    // }
+
+    // ═══════════════════════════════════════════════
+    //  CUSTOM CURSOR
+    // ═══════════════════════════════════════════════
+    const dot = document.getElementById('cursor-dot');
+    const ring = document.getElementById('cursor-ring');
+    let mx = 0, my = 0, rx = 0, ry = 0;
+    document.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; dot.style.left = mx + 'px'; dot.style.top = my + 'px'; });
+    function animateRing() { rx += (mx - rx) * 0.15; ry += (my - ry) * 0.15; ring.style.left = rx + 'px'; ring.style.top = ry + 'px'; requestAnimationFrame(animateRing); }
+    animateRing();
+    document.querySelectorAll('button, a, .cat-card, .product-card, .hero-circle-img, .subcat-chip').forEach(el => {
+      el.addEventListener('mouseenter', () => document.body.classList.add('cursor-hover'));
+      el.addEventListener('mouseleave', () => document.body.classList.remove('cursor-hover'));
+    });
+
+    // ═══════════════════════════════════════════════
+    //  SCROLL ANIMATIONS + NAV
+    // ═══════════════════════════════════════════════
+    function observeReveal() {
+      const obs = new IntersectionObserver(entries => {
+        entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } });
+      }, { threshold: 0.1 });
+      document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+    }
+    observeReveal();
+
+    window.addEventListener('scroll', () => {
+      document.getElementById('navbar').classList.toggle('scrolled', scrollY > 80);
+    });
+
+    // ═══════════════════════════════════════════════
+    //  COUNTER ANIMATION
+    // ═══════════════════════════════════════════════
+    function animateCounter(el) {
+      const target = parseInt(el.dataset.count);
+      const duration = 1800;
+      const start = performance.now();
+      const step = t => {
+        const progress = Math.min((t - start) / duration, 1);
+        const val = Math.floor(progress * target);
+        el.textContent = val >= 1000 ? (val / 1000).toFixed(0) + 'k+' : val + '+';
+        if (progress < 1) requestAnimationFrame(step);
+        else el.textContent = target >= 1000 ? (target / 1000).toFixed(0) + 'k+' : target + '+';
+      };
+      requestAnimationFrame(step);
+    }
+    const counterObs = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) { animateCounter(e.target); counterObs.unobserve(e.target); } });
+    }, { threshold: 0.5 });
+    document.querySelectorAll('[data-count]').forEach(el => counterObs.observe(el));
+
+    // ═══════════════════════════════════════════════
+    //  PETALS
+    // ═══════════════════════════════════════════════
+    function createPetals() {
+      const container = document.getElementById('petals');
+      for (let i = 0; i < 12; i++) {
+        const p = document.createElement('div');
+        p.className = 'petal';
+        p.style.cssText = `left:${Math.random() * 100}%;animation-duration:${6 + Math.random() * 8}s;animation-delay:${Math.random() * 8}s;width:${12 + Math.random() * 14}px;height:${16 + Math.random() * 18}px;opacity:${0.3 + Math.random() * 0.5};`;
+        container.appendChild(p);
+      }
+    }
+    createPetals();
+
+    // ═════════════════════
+
+  </script>
+  </script>
+</body>
+
+</html>

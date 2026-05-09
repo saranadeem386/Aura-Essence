@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homepage - Aura Essence</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="Styles/Index.css">
+</head>
+<body>
+
+    <!-- ═══════════════════ LOADER ═══════════════════ -->
+<div id="loader">
+    <div class="loader-logo">
+      Aura <span class="gold-text">Essence</span>
+    </div>
+    <div class="loader-bar-wrap">
+      <div class="loader-bar"></div>
+    </div>
+    <div class="loader-tagline">Luxury Skincare</div>
+  </div>
+
+
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <div class="toast-container">
+        <div class="toast-msg" id="toastMsg">✓ Added to Bag</div>
+    </div>
+
+    <div class="routine-widget" id="routineWidget">
+        <div class="routine-widget-label" id="widgetLabel">☀️ MORNING GLOW</div>
+        <div class="routine-widget-sub" id="widgetSub">Time for your AM ritual</div>
+    </div>
+
+    <!-- WILL IT WORK MODAL -->
+    <div class="wiw-overlay" id="wiwOverlay" onclick="closeWIW(event)">
+        <div class="wiw-modal" id="wiwModal">
+            <button class="wiw-close" onclick="closeWIWBtn()">✕</button>
+            <div class="wiw-verdict-wrap">
+                <span class="wiw-emoji" id="wiwEmoji">⚗️</span>
+                <div class="wiw-verdict-pill" id="wiwPill">Checking…</div>
+                <h3 class="wiw-combo-names" id="wiwComboNames"></h3>
+            </div>
+            <div class="wiw-divider"></div>
+            <div class="wiw-tip" id="wiwTip"></div>
+            <div class="wiw-cards" id="wiwCards"></div>
+            <div class="wiw-cta-row">
+                <button class="wiw-btn-primary" onclick="closeWIWBtn(); checkCompatibility()">SEE FULL DETAILS</button>
+                <button class="wiw-btn-secondary" onclick="closeWIWBtn()">CLOSE</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mobile Drawer Overlay -->
+ 
+
+    <!-- Announcement Bar -->
+    <div class="announcement-bar" id="announcementBar">
+        Free shipping over $65 <span>✦</span> Clean Beauty <span>✦</span> Clinically Tested <span>✦</span> Cruelty-Free
+    </div>
+
+   <nav id="navbar">
+    <img src="Assets/AURA LOGO (1).png" alt="" class="logo">
+    <ul class="nav-links">
+      <li><a href="index.html"  class="active"><span>Home</span>
+        <div class="nav-active-dot"></div></a></li>
+      <li><a href="about.html"><span>About</span> 
+        </a></li>
+      <li><a href="products.html"><span>Products</span></a></li>
+      <li><a href="Blog.html"><span>Blog</span></a></li>
+      <li><a href="contact.html"><span>Contact</span></a></li>
+      <li><a href="Order Process.html"><span>Order</span></a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="nav-icon-btn" onclick="showToast('❤️ Saved to wishlist!')">🤍</button>
+      <button class="nav-icon-btn">🛒</button>
+      <a href="Order Process.html" class="nav-cta"><span>Shop Now</span></a>
+    </div>
+  </nav>
+    <!-- HERO -->
+    <header class="hero" style="padding-top:160px">
+        <div class="hero-orb orb-1"></div>
+        <div class="hero-orb orb-2"></div>
+        <div class="hero-orb orb-3"></div>
+        <div class="petals-wrap" id="petalsWrap"></div>
+
+        <div class="hero-layout">
+            <div class="hero-text">
+                <p class="hero-eyebrow"><span class="eyebrow-line"></span>Botanical Magic</p>
+                <h1 class="hero-title">Reveal Your<br><em>Inner <span class="word-glow">Glow.</span></em></h1>
+                <p class="hero-sub">Science-backed botanicals crafted for skin that speaks for itself. Pure, potent, and perfectly yours.</p>
+                <div class="hero-btns">
+                    <a href="#products" class="btn-primary">Shop Collection</a>
+                    <a href="#quiz" class="btn-secondary">Take Skin Quiz</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <img class="hero-img-bg" src="https://images.unsplash.com/photo-1556228720-195a672e8a03?q=80&w=800&auto=format&fit=crop" alt="" crossorigin="anonymous">
+                <img class="hero-img-main" src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?q=80&w=800&auto=format&fit=crop" alt="Dermix skincare" crossorigin="anonymous">
+                <div class="hero-float-card hfc-1">
+                    <div class="hfc-label">Loved by</div>
+                    <div class="hfc-value">48K+</div>
+                    <div class="hfc-stars">★★★★★</div>
+                    <div class="hfc-sub">Verified Reviews</div>
+                </div>
+                <div class="hero-float-card hfc-2">
+                    <div class="hfc-label">Bestseller</div>
+                    <div class="hfc-value">Rose Serum</div>
+                    <div class="hfc-sub">✦ #1 in Brightening</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-scroll">
+            <div class="scroll-pill"><div class="scroll-dot"></div></div>
+            <span>Scroll</span>
+        </div>
+    </header>
+
+    <!-- MARQUEE -->
+    <div class="marquee-strip">
+        <div class="marquee-track" id="marqueeTrack"></div>
+    </div>
+
+    <!-- FEATURED PRODUCTS -->
+    <section class="products-section" id="products">
+        <div class="prod-section-head reveal">
+            <span class="section-eyebrow">Bestsellers</span>
+            <h2 class="section-title">Featured Products</h2>
+            <p class="section-sub">Premium, rose-infused skincare designed for your natural glow.</p>
+        </div>
+        <div class="product-scroll" id="productGrid"></div>
+    </section>
+
+    <!-- QUIZ -->
+    <section class="quiz-section" id="quiz">
+        <div class="text-center mb-5 reveal">
+            <span class="section-eyebrow">Personalized For You</span>
+            <h2 class="section-title">Find Your Ritual</h2>
+        </div>
+        <div class="reveal reveal-d1">
+            <div class="quiz-card">
+                <div class="quiz-progress" id="quizProgress">
+                    <div class="progress-pip active"></div>
+                    <div class="progress-pip"></div>
+                    <div class="progress-pip"></div>
+                </div>
+                <div class="quiz-step active" id="step1">
+                    <p class="quiz-step-label">SKIN QUIZ · 01/03</p>
+                    <h4 class="quiz-question">What is your primary skin concern?</h4>
+                    <div class="quiz-option" data-val="dullness">Dullness &amp; Dark Spots</div>
+                    <div class="quiz-option" data-val="aging">Fine Lines &amp; Aging</div>
+                    <div class="quiz-option" data-val="dryness">Dryness &amp; Dehydration</div>
+                    <div class="quiz-option" data-val="oily">Oily &amp; Acne Prone</div>
+                    <div class="quiz-nav"><button class="btn-quiz-next" onclick="nextStep(1)">NEXT →</button></div>
+                </div>
+                <div class="quiz-step" id="step2">
+                    <p class="quiz-step-label">SKIN QUIZ · 02/03</p>
+                    <h4 class="quiz-question">What's your skin type?</h4>
+                    <div class="quiz-option" data-val="dry">Dry</div>
+                    <div class="quiz-option" data-val="combo">Combination</div>
+                    <div class="quiz-option" data-val="oilyt">Oily</div>
+                    <div class="quiz-option" data-val="sensitive">Sensitive</div>
+                    <div class="quiz-nav">
+                        <button class="btn-quiz-back" onclick="prevStep(2)">←</button>
+                        <button class="btn-quiz-next" onclick="nextStep(2)">NEXT →</button>
+                    </div>
+                </div>
+                <div class="quiz-step" id="step3">
+                    <p class="quiz-step-label">SKIN QUIZ · 03/03</p>
+                    <h4 class="quiz-question">How many steps do you prefer?</h4>
+                    <div class="quiz-option" data-val="minimal">Minimal (2–3 steps)</div>
+                    <div class="quiz-option" data-val="moderate">Moderate (4–5 steps)</div>
+                    <div class="quiz-option" data-val="full">Full Ritual (6+ steps)</div>
+                    <div class="quiz-nav">
+                        <button class="btn-quiz-back" onclick="prevStep(3)">←</button>
+                        <button class="btn-quiz-next" onclick="showResult()">GET MY ROUTINE ✦</button>
+                    </div>
+                </div>
+                <div class="quiz-result" id="quizResult">
+                    <div class="result-icon" id="resultIcon">🌹</div>
+                    <span class="result-badge" id="resultBadge">Your Routine</span>
+                    <h3 class="result-title" id="resultTitle">The Glow Ritual</h3>
+                    <p class="result-desc" id="resultDesc"></p>
+                    <div class="result-products" id="resultProducts"></div>
+                    <button class="btn-quiz-next w-100 mb-3" style="max-width:320px;margin:0 auto 12px;display:block">SHOP MY ROUTINE →</button>
+                    <button class="btn-restart" onclick="restartQuiz()">↺ Retake Quiz</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CHECKER -->
+    <section class="checker-section" id="checker">
+        <div class="text-center mb-5 reveal">
+            <span class="section-eyebrow">🌙 Smart Skincare</span>
+            <h2 class="section-title">Compatibility Checker</h2>
+            <p class="section-sub" style="margin:0 auto">Check if your favorite ingredients play well together.</p>
+        </div>
+        <div class="checker-box reveal reveal-d1">
+            <div class="row g-3 align-items-center">
+                <div class="col-md-5">
+                    <label class="ingredient-label">Ingredient 1</label>
+                    <select id="prod1" class="ingredient-select">
+                        <option value="">Select Ingredient</option>
+                        <option value="retinol">Retinol</option>
+                        <option value="vit-c">Vitamin C</option>
+                        <option value="hyaluronic">Hyaluronic Acid</option>
+                        <option value="niacinamide">Niacinamide</option>
+                        <option value="aha">AHA / BHA</option>
+                        <option value="peptides">Peptides</option>
+                        <option value="spf">SPF / Sunscreen</option>
+                    </select>
+                </div>
+                <div class="col-md-2 plus-divider">＋</div>
+                <div class="col-md-5">
+                    <label class="ingredient-label">Ingredient 2</label>
+                    <select id="prod2" class="ingredient-select">
+                        <option value="">Select Ingredient</option>
+                        <option value="retinol">Retinol</option>
+                        <option value="vit-c">Vitamin C</option>
+                        <option value="hyaluronic">Hyaluronic Acid</option>
+                        <option value="niacinamide">Niacinamide</option>
+                        <option value="aha">AHA / BHA</option>
+                        <option value="peptides">Peptides</option>
+                        <option value="spf">SPF / Sunscreen</option>
+                    </select>
+                </div>
+            </div>
+            <div class="checker-btn-row">
+                <button class="btn-check" onclick="checkCompatibility()">🔬 CHECK COMBINATION</button>
+                <button class="btn-will-work" onclick="checkWillItWork()">
+                    <span class="btn-will-work-icon">⚗️</span>
+                    <span>WILL IT WORK?</span>
+                </button>
+            </div>
+            <div id="resultBox" class="result-area">
+                <h5 id="resultTitle2"></h5>
+                <p id="resultText" class="mb-0"></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- RITUAL -->
+    <section class="ritual-section" id="ritualSection">
+        <p class="ritual-hint" id="ritualHint"><span>●</span> <span id="hintText">HOVER TO SWITCH TO NIGHT RITUAL</span></p>
+        <div class="ritual-grid">
+            <div class="ritual-img-wrap">
+                <img class="ritual-img morning" src="https://images.unsplash.com/photo-1552046122-03184de85e08?q=80&w=900&auto=format&fit=crop" alt="Morning routine">
+                <img class="ritual-img night" src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?q=80&w=900&auto=format&fit=crop" alt="Night routine">
+            </div>
+            <div class="ritual-content" id="ritualContent">
+                <div class="ritual-panel am-panel show" id="amPanel">
+                    <span class="ritual-mode-badge am-badge">☀ AM ROUTINE</span>
+                    <h2 class="ritual-title">Morning<br><em>Protection.</em></h2>
+                    <div class="step-item"><span class="step-num">01</span><div class="step-text"><h6>Purify</h6><p>Cleanse with Rose Water to prep the canvas.</p></div></div>
+                    <div class="step-item"><span class="step-num">02</span><div class="step-text"><h6>Treat</h6><p>Vitamin C for 12-hour antioxidant shield.</p></div></div>
+                    <div class="step-item"><span class="step-num">03</span><div class="step-text"><h6>Protect</h6><p>SPF 50 to lock in glow and shield from UV damage.</p></div></div>
+                </div>
+                <div class="ritual-panel pm-panel" id="pmPanel">
+                    <span class="ritual-mode-badge pm-badge">🌙 PM RITUAL</span>
+                    <h2 class="ritual-title">Night<br><em>Recovery.</em></h2>
+                    <div class="step-item"><span class="step-num">01</span><div class="step-text"><h6>Deep Cleanse</h6><p>Remove urban pollutants and makeup thoroughly.</p></div></div>
+                    <div class="step-item"><span class="step-num">02</span><div class="step-text"><h6>Resurface</h6><p>Apply Retinol to boost cellular turnover overnight.</p></div></div>
+                    <div class="step-item"><span class="step-num">03</span><div class="step-text"><h6>Intense Hydration</h6><p>Seal with Barrier Balm for overnight repair.</p></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INGREDIENTS -->
+    <section class="ingredients-section" id="ingredients">
+        <div class="container">
+            <div class="row align-items-center gy-5">
+                <div class="col-md-5 reveal">
+                    <span class="section-eyebrow">What's Inside</span>
+                    <h2 class="ingredients-title">Clean<br><em>Chemistry.</em></h2>
+                    <p class="ingredients-sub">Only what your skin truly needs. No parabens, no toxins, no compromise — ever.</p>
+                    <div class="cert-tags">
+                        <span class="cert-tag">Paraben-Free</span>
+                        <span class="cert-tag">Vegan</span>
+                        <span class="cert-tag">Cruelty-Free</span>
+                        <span class="cert-tag">Derm Tested</span>
+                    </div>
+                </div>
+                <div class="col-md-6 offset-md-1 reveal reveal-d2">
+                    <div class="bubble-field" id="bubbleField"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+ <div class="newsletter-strip">
+    <span class="newsletter-eyebrow">✦ Join The Club</span>
+    <h3 class="newsletter-h">Glow Starts in<br><em>Your Inbox</em></h3>
+    <p class="newsletter-p">Exclusive deals, skincare rituals, and early access to new launches — delivered with love.</p>
+    <div class="newsletter-form">
+        <input type="email" class="newsletter-input" id="newsletterEmail" placeholder="your@email.com">
+        <button onclick="subscribeNewsletter()"><span>Subscribe ✦</span></button>
+    </div>
+    <p id="newsletterMsg" style="display:none;"></p>
+    <div class="newsletter-trust">
+        <div class="newsletter-trust-item"><span>🔒</span> No Spam, Ever</div>
+        <div class="newsletter-trust-item"><span>🌹</span> Weekly Glow Tips</div>
+        <div class="newsletter-trust-item"><span>✦</span> Unsubscribe Anytime</div>
+    </div>
+</div>
+
+  <!-- ═══════════════════ FOOTER ═══════════════════ -->
+  <footer>
+    <div class="footer-top">
+      <div class="footer-top-inner">
+        <div>
+          <img src="Assets/AURA LOGO (1).png" width="200px" alt="" class="logo">
+          <p class="footer-desc">Crafting botanical science to reveal your skin's natural luminosity. Where dermatology
+            meets artistry — because your skin deserves both.</p>
+          <div class="footer-socials">
+            <button class="footer-social-btn" title="Instagram"
+              onclick="showToast('Follow us on Instagram!')">📷</button>
+            <button class="footer-social-btn" title="TikTok" onclick="showToast('Follow us on TikTok!')">🎵</button>
+            <button class="footer-social-btn" title="Twitter" onclick="showToast('Follow us on Twitter!')">🐦</button>
+            <button class="footer-social-btn" title="Facebook" onclick="showToast('Follow us on Facebook!')">📘</button>
+            <button class="footer-social-btn" title="YouTube" onclick="showToast('Subscribe on YouTube!')">▶️</button>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title">Shop</div>
+          <ul class="footer-links-list">
+            <li><a href="products.html"><span class="fl-icon">›</span>All Products</a></li>
+            <li><a href="products.html"><span class="fl-icon">›</span>New Arrivals</a></li>
+            <li><a href="products.html"><span class="fl-icon">›</span>Best Sellers</a></li>
+            <li><a href="products.html"><span class="fl-icon">›</span>Face Care</a></li>
+            <li><a href="products.html"><span class="fl-icon">›</span>Hair Care</a></li>
+            <li><a href="products.html"><span class="fl-icon">›</span>Fragrance</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Help &amp; Info</div>
+          <ul class="footer-links-list">
+            <li><a href="about.html"><span class="fl-icon">›</span>About Us</a></li>
+            <li><a href="products.html"><span class="fl-icon">›</span>Our Ingredients</a></li>
+            <li><a href="Order Process.html"><span class="fl-icon">›</span>Track Your Order</a></li>
+            <li><a href="Blog.html"><span class="fl-icon">›</span>All Articles</a></li>
+            <li><a href="index.html"><span class="fl-icon">›</span>Skincare</a></li>
+            <li><a href="products.html"><span class="fl-icon">›</span>Ingredients</a></li>
+            <li><a href="Blog.html"><span class="fl-icon">›</span>Treatments</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Contact Us</div>
+          <div class="footer-contact-item"><span class="fi-icon">📍</span><span>123 Glow Street, Beauty
+              District,<br>Karachi, Pakistan</span></div>
+          <div class="footer-contact-item"><span class="fi-icon">📞</span><a href="tel:+92300000000">+92 300 000
+              0000</a></div>
+          <div class="footer-contact-item"><span class="fi-icon">✉️</span><a
+              href="mailto:hello@auraessence.pk">hello@auraessencepk</a></div>
+          <div class="footer-contact-item"><span class="fi-icon">🕐</span><span>Mon – Sat: 9am – 6pm PKT</span></div>
+          <div style="margin-top:20px">
+            <div class="footer-col-title">The Glow Journal</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-bottom-inner">
+        <div class="footer-copy">© 2026 Aura Essence. All Rights Reserved.</div>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+          <a href="#">Sitemap</a>
+        </div>
+        <div class="footer-made">Designed by Alina Goli</div>
+      </div>
+    </div>
+  </footer>
+    <script>
+
+        /* ===== LOADER CONTROLLER ===== */
+document.addEventListener('DOMContentLoaded', () => {
+  // Optional: Add minimum load time for smooth UX
+  const minLoadTime = 2000; // 2 seconds
+  const startTime = Date.now();
+
+  function hideLoader() {
+    const elapsed = Date.now() - startTime;
+    const remaining = minLoadTime - elapsed;
+
+    if (remaining > 0) {
+      setTimeout(() => {
+        finalizeLoader();
+      }, remaining);
+    } else {
+      finalizeLoader();
+    }
+  }
+
+  function finalizeLoader() {
+    const loader = document.getElementById('loader');
+    if (loader) {
+      loader.classList.add('gone');
+      
+      // Remove from DOM after transition completes
+      setTimeout(() => {
+        if (loader.parentNode) {
+          loader.remove();
+        }
+      }, 600); // Match CSS transition duration
+    }
+  }
+
+  // Hide loader when all resources are loaded
+  window.addEventListener('load', hideLoader);
+
+  // Fallback: Hide after 5 seconds max if load event fails
+  setTimeout(() => {
+    const loader = document.getElementById('loader');
+    if (loader && !loader.classList.contains('gone')) {
+      finalizeLoader();
+    }
+  }, 5000);
+});
+
+/* ===== OPTIONAL: Progress Simulation for Demo ===== */
+// If you want the bar to animate even before content loads:
+(function simulateProgress() {
+  const bar = document.querySelector('.loader-bar');
+  if (!bar) return;
+  
+  let progress = 0;
+  const interval = setInterval(() => {
+    progress += Math.random() * 15;
+    if (progress >= 100) {
+      progress = 100;
+      clearInterval(interval);
+    }
+    bar.style.width = progress + '%';
+  }, 200);
+})();
+    /* ── CURSOR (desktop only) ── */
+    const cursor = document.getElementById('cursor');
+    const cursorRing = document.getElementById('cursorRing');
+    let mx = 0, my = 0, rx = 0, ry = 0;
+    if (cursor) {
+        document.addEventListener('mousemove', e => {
+            mx = e.clientX; my = e.clientY;
+            cursor.style.left = mx + 'px'; cursor.style.top = my + 'px';
+        });
+        (function animRing() {
+            rx += (mx - rx) * 0.12; ry += (my - ry) * 0.12;
+            cursorRing.style.left = rx + 'px'; cursorRing.style.top = ry + 'px';
+            requestAnimationFrame(animRing);
+        })();
+        document.querySelectorAll('a,button,.quiz-option,.product-card,select,.bubble,.cert-tag').forEach(el => {
+            el.addEventListener('mouseenter', () => { cursor.classList.add('hovered'); cursorRing.classList.add('hovered'); });
+            el.addEventListener('mouseleave', () => { cursor.classList.remove('hovered'); cursorRing.classList.remove('hovered'); });
+        });
+    }
+
+    /* ── MOBILE DRAWER ── */
+    function toggleDrawer() {
+        const drawer = document.getElementById('mobileDrawer');
+        const overlay = document.getElementById('drawerOverlay');
+        const ham = document.getElementById('hamburger');
+        const isOpen = drawer.classList.contains('open');
+        drawer.classList.toggle('open', !isOpen);
+        overlay.classList.toggle('open', !isOpen);
+        ham.classList.toggle('open', !isOpen);
+        document.body.style.overflow = isOpen ? '' : 'hidden';
+    }
+    function closeDrawer() {
+        document.getElementById('mobileDrawer').classList.remove('open');
+        document.getElementById('drawerOverlay').classList.remove('open');
+        document.getElementById('hamburger').classList.remove('open');
+        document.body.style.overflow = '';
+    }
+    function toggleSubMenu(el, e) {
+        e.preventDefault();
+        const sub = el.nextElementSibling;
+        if (sub && sub.classList.contains('mobile-sub-links')) {
+            sub.classList.toggle('open');
+        }
+    }
+
+    /* ── NAVBAR ── */
+    const announcementBar = document.getElementById('announcementBar');
+    const nav = document.getElementById('navbar');
+    function updateNavTop() {
+        const announceH = announcementBar.offsetHeight;
+        nav.style.top = window.scrollY > 10 ? '0' : announceH + 'px';
+    }
+    updateNavTop();
+    window.addEventListener('scroll', () => {
+        updateNavTop();
+        nav.classList.toggle('scrolled', window.scrollY > 60);
+    });
+    window.addEventListener('resize', updateNavTop);
+
+   
+    /* ── CURSOR GLOW ── */
+    (function() {
+        const hero = document.getElementById('hero');
+        const glowEl = document.getElementById('heroCursorGlow');
+        if (!glowEl) return;
+        let gx = 0, gy = 0, tx = 0, ty = 0, inside = false;
+        hero.addEventListener('mouseenter', () => inside = true);
+        hero.addEventListener('mouseleave', () => { inside = false; glowEl.style.opacity = 0; });
+        document.addEventListener('mousemove', e => {
+            if (!inside) return;
+            const rect = hero.getBoundingClientRect();
+            tx = e.clientX - rect.left; ty = e.clientY - rect.top; glowEl.style.opacity = 1;
+        });
+        function anim() { gx += (tx - gx) * 0.1; gy += (ty - gy) * 0.1; glowEl.style.left = gx + 'px'; glowEl.style.top = gy + 'px'; requestAnimationFrame(anim); }
+        anim();
+    })();
+
+    /* ── PARTICLES ── */
+    (function() {
+        const container = document.getElementById('heroParticles');
+        const MAX = 18; let count = 0;
+        const types = [
+            { min:3, max:7, colors:['rgba(244,63,110,0.7)','rgba(255,133,184,0.65)'] },
+            { min:2, max:5, colors:['rgba(212,169,106,0.55)','rgba(240,213,168,0.6)'] },
+            { min:4, max:9, colors:['rgba(255,250,247,0.45)','rgba(255,240,245,0.5)'] },
+        ];
+        function spawn() {
+            if (count >= MAX) return; count++;
+            const p = document.createElement('div'); p.className = 'particle';
+            const t = types[Math.floor(Math.random() * types.length)];
+            const size = t.min + Math.random() * (t.max - t.min);
+            const color = t.colors[Math.floor(Math.random() * t.colors.length)];
+            const x = (0.5 + Math.random() * 0.5) * 100;
+            const dx = (Math.random() - 0.5) * 100 + 'px';
+            const dy = -(100 + Math.random() * 180) + 'px';
+            const dur = 4 + Math.random() * 6, delay = Math.random() * 3;
+            p.style.cssText = `width:${size}px;height:${size}px;background:${color};left:${x}%;top:90%;box-shadow:0 0 ${size * 2}px ${color};--dx:${dx};--dy:${dy};animation-duration:${dur}s;animation-delay:${delay}s;`;
+            container.appendChild(p);
+            setTimeout(() => { p.remove(); count--; spawn(); }, (dur + delay) * 1000);
+        }
+        for (let i = 0; i < MAX; i++) setTimeout(() => spawn(), i * 200);
+    })();
+
+    /* ── PETALS ── */
+    const petalsWrap = document.getElementById('petalsWrap');
+    for (let i = 0; i < 12; i++) {
+        const p = document.createElement('div'); p.className = 'petal';
+        const colors = ['var(--pink-200)','var(--pink-100)','var(--pink-300)','var(--blush)'];
+        p.style.cssText = `left:${Math.random()*100}%;top:-20px;width:${4+Math.random()*5}px;height:${6+Math.random()*9}px;background:${colors[Math.floor(Math.random()*colors.length)]};opacity:${0.3+Math.random()*0.4};animation-duration:${6+Math.random()*10}s;animation-delay:${Math.random()*8}s;transform:rotate(${Math.random()*360}deg);`;
+        petalsWrap.appendChild(p);
+    }
+
+    /* ── MARQUEE ── */
+    const marqueeItems = ['Rose Glow','Botanical Magic','Clean Beauty','SPF Protected','Vegan Formula','Dermatologist Tested','Cruelty Free','Paraben Free'];
+    const track = document.getElementById('marqueeTrack');
+    [...marqueeItems,...marqueeItems].forEach(item => {
+        track.innerHTML += `<span class="marquee-item">${item}</span><span class="marquee-item marquee-sep">✦</span>`;
+    });
+
+    /* ── PRODUCTS ── */
+    const products = [
+        { name:'Rose Glow Serum',     cat:'Serums',       price:'$40', old:'$55', img:'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=400&h=400&fit=crop&auto=format&q=80', badge:'Bestseller', stars:'★★★★★' },
+        { name:'Hyaluronic Mist',     cat:'Serums',       price:'$35', old:'$48', img:'https://images.unsplash.com/photo-1556228720-195a672e8a03?w=400&h=400&fit=crop&auto=format&q=80', badge:'New',        stars:'★★★★☆' },
+        { name:'Barrier Balm',        cat:'Moisturizers', price:'$52', old:null,   img:'https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?w=400&h=400&fit=crop&auto=format&q=80', badge:null,        stars:'★★★★★' },
+        { name:'Vitamin C Brightener',cat:'Serums',       price:'$45', old:'$60', img:'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=400&h=400&fit=crop&auto=format&q=80', badge:'Sale',       stars:'★★★★★' },
+        { name:'Retinol Night Cream', cat:'Moisturizers', price:'$58', old:null,   img:'https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=400&h=400&fit=crop&auto=format&q=80', badge:null,        stars:'★★★★☆' },
+        { name:'Pink Edit Cleanser',  cat:'Face Care',    price:'$28', old:null,   img:'https://images.unsplash.com/photo-1631390180961-ddb484f4e5a5?w=400&h=400&fit=crop&auto=format&q=80', badge:'Popular',    stars:'★★★★★' },
+    ];
+    const grid = document.getElementById('productGrid');
+    products.forEach(p => {
+        const card = document.createElement('div'); card.className = 'product-card reveal';
+        card.innerHTML = `
+            <div class="product-img-wrap">
+                <img src="${p.img}" alt="${p.name}" loading="lazy" onload="this.classList.add('loaded')" onerror="this.src='https://picsum.photos/seed/${encodeURIComponent(p.name)}/400/400';this.classList.add('loaded');">
+                ${p.badge ? `<span class="product-badge">${p.badge}</span>` : ''}
+                <button class="wishlist-btn" onclick="toggleWish(this)">♡</button>
+                <button class="quick-add-btn" onclick="showToast('✓ Added to Bag')">+ Add to Bag</button>
+            </div>
+            <div class="product-info">
+                <span class="prod-cat">${p.cat}</span>
+                <h5 class="prod-name">${p.name}</h5>
+                <div class="prod-stars">${p.stars}</div>
+                <div class="prod-price-row">
+                    <span class="prod-price">${p.price}</span>
+                    ${p.old ? `<span class="prod-old">${p.old}</span>` : ''}
+                </div>
+            </div>`;
+        grid.appendChild(card);
+    });
+
+    function toggleWish(btn) {
+        const w = btn.textContent === '♥';
+        btn.textContent = w ? '♡' : '♥'; btn.style.color = w ? '' : 'var(--rose)';
+        btn.classList.toggle('active', !w);
+        showToast(w ? '♡ Removed from Wishlist' : '♥ Added to Wishlist');
+    }
+    function showToast(msg) {
+        const t = document.getElementById('toastMsg');
+        t.textContent = msg; t.classList.add('show');
+        setTimeout(() => t.classList.remove('show'), 2500);
+    }
+
+    /* ── QUIZ ── */
+    let answers = {};
+    const routines = {
+        dullness: { icon:'✨', badge:'Brightening Routine', title:'The Radiance Ritual',  desc:'Targeted brightening actives to fade dark spots and reveal luminous, glowing skin.', products:['Vitamin C Serum','Rose Toner','Niacinamide Drops'] },
+        aging:    { icon:'🌿', badge:'Anti-Aging Routine',  title:'The Youth Ritual',     desc:'Peptide-rich formulas that visibly smooth, firm, and restore elasticity over time.', products:['Retinol Cream','Peptide Serum','Barrier Balm'] },
+        dryness:  { icon:'💧', badge:'Hydration Routine',   title:'The Moisture Ritual',  desc:'Deep hydration that locks in moisture and restores your skin barrier from within.', products:['Hyaluronic Serum','Rich Moisturizer','Facial Oil'] },
+        oily:     { icon:'🌸', badge:'Balancing Routine',   title:'The Clear Ritual',     desc:'Gentle actives that balance oil production while keeping skin calm and clear.', products:['Niacinamide Serum','BHA Toner','Gel Moisturizer'] },
+    };
+    document.querySelectorAll('.quiz-option').forEach(opt => {
+        opt.addEventListener('click', function() {
+            this.closest('.quiz-step').querySelectorAll('.quiz-option').forEach(o => o.classList.remove('selected'));
+            this.classList.add('selected');
+        });
+    });
+    function nextStep(n) {
+        const sel = document.querySelector(`#step${n} .quiz-option.selected`);
+        if (!sel) { showToast('⚠ Please select an option'); return; }
+        answers[`step${n}`] = sel.dataset.val;
+        document.getElementById(`step${n}`).classList.remove('active');
+        document.getElementById(`step${n+1}`).classList.add('active');
+        document.querySelectorAll('.progress-pip').forEach((p, i) => p.classList.toggle('active', i <= n - 1));
+    }
+    function prevStep(n) {
+        document.getElementById(`step${n}`).classList.remove('active');
+        document.getElementById(`step${n-1}`).classList.add('active');
+        document.querySelectorAll('.progress-pip').forEach((p, i) => p.classList.toggle('active', i <= n - 3));
+    }
+    function showResult() {
+        const sel = document.querySelector('#step3 .quiz-option.selected');
+        if (!sel) { showToast('⚠ Please select an option'); return; }
+        answers.step3 = sel.dataset.val;
+        const r = routines[answers.step1] || routines.dullness;
+        document.getElementById('resultIcon').textContent = r.icon;
+        document.getElementById('resultBadge').textContent = r.badge;
+        document.getElementById('resultTitle').textContent = r.title;
+        document.getElementById('resultDesc').textContent = r.desc;
+        document.getElementById('resultProducts').innerHTML = r.products.map(p => `<span class="result-tag">${p}</span>`).join('');
+        document.querySelectorAll('.quiz-step').forEach(s => s.classList.remove('active'));
+        document.getElementById('quizResult').style.display = 'block';
+        document.querySelectorAll('.progress-pip').forEach(p => p.classList.add('active'));
+    }
+    function restartQuiz() {
+        answers = {};
+        document.getElementById('quizResult').style.display = 'none';
+        document.querySelectorAll('.quiz-step').forEach(s => s.classList.remove('active'));
+        document.getElementById('step1').classList.add('active');
+        document.querySelectorAll('.quiz-option').forEach(o => o.classList.remove('selected'));
+        document.querySelectorAll('.progress-pip').forEach((p, i) => p.classList.toggle('active', i === 0));
+    }
+
+    /* ── COMPATIBILITY DATA ── */
+    const ingredientNames = { 'retinol':'Retinol','vit-c':'Vitamin C','hyaluronic':'Hyaluronic Acid','niacinamide':'Niacinamide','aha':'AHA / BHA','peptides':'Peptides','spf':'SPF / Sunscreen' };
+   const dangerPairs = [
+    { pair:['retinol','vit-c'],       warn:false, tip:'Yeh dono ek dosray ko destabilize kartay hain aur irritation ka sabab ban saktay hain. Vitamin C subah lagao, Retinol raat ko.',   cards:[{icon:'⚡',title:'Kyun Clash Hota Hai',text:'Dono potent actives hain jo low pH par compete kartay hain.'},{icon:'🕐',title:'Safe Tariqa',text:'AM: Vitamin C. PM: Retinol. Kabhi layer mat karo.'}] },
+    { pair:['retinol','aha'],          warn:false, tip:'Double exfoliation se extreme irritation aur barrier damage hota hai. Alternate nights use karo.',                                  cards:[{icon:'🔴',title:'Risk Level',text:'Zyada. Dono skin barrier strip kartay hain.'},{icon:'📅',title:'Safe Routine',text:'Monday: AHA. Wednesday: Retinol.'}] },
+    { pair:['vit-c','aha'],            warn:false, tip:'Dono acidic hain — ek saath lagaanay se skin overwhelm ho jata hai.',                                                               cards:[{icon:'🧪',title:'Problem',text:'AHAs + Vitamin C = acidic overload.'},{icon:'💡',title:'Smart Swap',text:'Vitamin C AM use karo. AHA alag evening mein.'}] },
+    { pair:['retinol','niacinamide'],  warn:true,  tip:'Yeh saath use ho saktay hain — Niacinamide actually Retinol ki irritation kam karta hai.',                                         cards:[{icon:'⚠️',title:'Purana Myth',text:'Niacinamide + retinol clash ab largely debunked hai.'},{icon:'✅',title:'Best Practice',text:'Pehle niacinamide lagao buffer ki tarah, phir retinol.'}] },
+    { pair:['aha','niacinamide'],      warn:true,  tip:'AHA ke baad niacinamide lagaanay se flushing ho sakti hai. Inko alag karo — AHA PM, niacinamide AM.',                            cards:[{icon:'⚠️',title:'Caution',text:'AHA niacinamide ko nicotinic acid mein convert kar sakta hai.'},{icon:'🕐',title:'Safe Split',text:'AHA raat ko. Niacinamide subah.'}] },
+    { pair:['retinol','spf'],          warn:false, tip:'Retinol skin ko sun-sensitive banata hai. Retinol sirf raat ko lagao aur subah SPF zaroor use karo.',                             cards:[{icon:'🌙',title:'Sirf PM',text:'Retinol sirf raat ko effective hai.'},{icon:'🛡️',title:'SPF Zaroori',text:'Har subah SPF laga kar retinol effects protect karo.'}] },
+    { pair:['vit-c','vit-c'],          warn:false, tip:'Ek hi cheez double karnay ka koi faida nahi — product waste hoga.',                                                                cards:[{icon:'💰',title:'Product Waste',text:'Ek layer kaafi hai.'},{icon:'💡',title:'Better Choice',text:'Doosra complementary ingredient add karo.'}] },
+    { pair:['aha','aha'],              warn:false, tip:'Double AHA serious over-exfoliation aur barrier damage karta hai.',                                                                 cards:[{icon:'🔴',title:'Over-Exfoliation',text:'Skin red, raw aur sensitive ho sakti hai.'},{icon:'📅',title:'Rule',text:'Ek hi AHA product use karo, week mein 2-3 baar.'}] },
+];
+const safePairs = {
+    'hyaluronic+niacinamide': { tip:'Hydration power couple — plump aur calm skin ke liye best combination.',               cards:[{icon:'💧',title:'Kya Karta Hai',text:'HA moisture draw karta hai, Niacinamide lock karta hai.'},{icon:'🌟',title:'Best For',text:'Har skin type. AM aur PM dono.'}] },
+    'hyaluronic+vit-c':       { tip:'Vitamin C ke saath HA absorption aur brightening dono boost karta hai.',              cards:[{icon:'✨',title:'Synergy',text:'HA hydrate karta hai taakay Vitamin C behetar penetrate kare.'},{icon:'☀️',title:'Kab Use Karo',text:'Perfect AM combo.'}] },
+    'peptides+hyaluronic':    { tip:'Bouncy, plump skin ke liye ultimate anti-aging duo.',                                  cards:[{icon:'🌿',title:'Anti-Aging',text:'Peptides collagen signal kartay hain; HA supple rakhta hai.'},{icon:'🕐',title:'Routine Tip',text:'AM aur PM dono theek hain.'}] },
+    'niacinamide+spf':        { tip:'Niacinamide SPF se pehle skin tayar karta hai — perfect AM pairing.',                 cards:[{icon:'🛡️',title:'Kyun Kaam Karta Hai',text:'Niacinamide calm karta hai; SPF protect karta hai.'},{icon:'🌅',title:'Morning Must',text:'Niacinamide lagao, 2 min wait karo, phir SPF.'}] },
+    'vit-c+spf':              { tip:'Yeh combo UV protection effectively double karta hai.',                                cards:[{icon:'☀️',title:'Sun Defense Duo',text:'Antioxidants + UV blockers = behetar protection.'},{icon:'🌟',title:'Glow Tip',text:'Vitamin C → moisturizer → SPF.'}] },
+    'aha+spf':                { tip:'AHA skin photosensitive banata hai — hamesha SPF follow karo.',                       cards:[{icon:'⚠️',title:'Important Note',text:'AHA dead skin hatata hai jo kuch UV protection deta tha.'},{icon:'🌙',title:'Best Practice',text:'AHA sirf PM. SPF har subah.'}] },
+    'peptides+niacinamide':   { tip:'Yeh dono saath mein skin tone even karte hain aur collagen support karte hain.',      cards:[{icon:'✅',title:'Safe Combo',text:'Koi pH conflict nahi. Dono skin-friendly hain.'},{icon:'💡',title:'Pro Tip',text:'Pehle niacinamide, phir peptide serum.'}] },
+    'peptides+spf':           { tip:'Peptides skin repair karte hain aur SPF uss repair ko protect karta hai.',            cards:[{icon:'🌿',title:'Repair + Protect',text:'Excellent daytime pairing.'},{icon:'🌅',title:'AM Routine',text:'Peptide serum → moisturizer → SPF.'}] },
+    'peptides+vit-c':         { tip:'Vitamin C collagen synthesis mein madad karta hai, peptides ussay strengthen karte hain — great combo.',  cards:[{icon:'✨',title:'Synergy',text:'Vitamin C + peptides = stronger collagen support.'},{icon:'🕐',title:'Order',text:'Pehle Vitamin C (thin), phir peptides.'}] },
+    'hyaluronic+spf':         { tip:'Hydrated skin par SPF zyada evenly apply hota hai — excellent morning combo.',        cards:[{icon:'💧',title:'Layering Tip',text:'HA pehle, SPF upar — koi interference nahi.'},{icon:'🌅',title:'AM Staple',text:'Har subah yeh dono use karo.'}] },
+    'hyaluronic+aha':         { tip:'AHA exfoliate karta hai, HA moisture wapas bharta hai — smart balance.',              cards:[{icon:'⚖️',title:'Balance',text:'Exfoliation ke baad hydration critical hai.'},{icon:'🌙',title:'PM Order',text:'Pehle AHA, dry hone do, phir HA serum.'}] },
+    'hyaluronic+retinol':     { tip:'HA retinol ki dryness aur irritation buffer karta hai — excellent pairing.',          cards:[{icon:'💧',title:'Buffering Effect',text:'HA retinol side effects significantly kam karta hai.'},{icon:'🌙',title:'PM Tip',text:'Pehle HA lagao, phir retinol upar.'}] },
+    'hyaluronic+peptides':    { tip:'Bouncy, plump skin ke liye ultimate anti-aging duo.',                                  cards:[{icon:'🌿',title:'Anti-Aging',text:'Peptides collagen signal kartay hain; HA supple rakhta hai.'},{icon:'🕐',title:'Routine Tip',text:'AM aur PM dono theek hain.'}] },
+    'niacinamide+vit-c':      { tip:'Yeh dono saath use ho saktay hain — brightening ke liye effective combination.',      cards:[{icon:'✨',title:'Brightening Duo',text:'Niacinamide dark spots target karta hai, Vitamin C glow deta hai.'},{icon:'💡',title:'Order',text:'Pehle Vitamin C, phir niacinamide.'}] },
+    'niacinamide+hyaluronic': { tip:'Hydration power couple — plump aur calm skin ke liye best combination.',               cards:[{icon:'💧',title:'Kya Karta Hai',text:'HA moisture draw karta hai, Niacinamide lock karta hai.'},{icon:'🌟',title:'Best For',text:'Har skin type. AM aur PM dono.'}] },
+    'niacinamide+peptides':   { tip:'Yeh dono saath mein skin tone even karte hain aur collagen support karte hain.',      cards:[{icon:'✅',title:'Safe Combo',text:'Koi pH conflict nahi. Dono skin-friendly hain.'},{icon:'💡',title:'Pro Tip',text:'Pehle niacinamide, phir peptide serum.'}] },
+    'niacinamide+retinol':    { tip:'Yeh saath use ho saktay hain — Niacinamide actually Retinol ki irritation kam karta hai.', cards:[{icon:'✅',title:'Proven Safe',text:'Niacinamide retinol ki redness buffer karta hai.'},{icon:'🕐',title:'Order',text:'Pehle niacinamide, phir retinol.'}] },
+};
+    function getPairData(p1, p2) {
+        if (p1 === p2) return { type:'no', emoji:'🚫', verdict:'Redundant', tip:'Double-dosing the same ingredient adds no benefit.', cards:[{icon:'💰',title:'Save Product',text:'One application is enough.'},{icon:'💡',title:'Better Choice',text:'Pair with something complementary.'}] };
+        const danger = dangerPairs.find(d => d.pair.includes(p1) && d.pair.includes(p2));
+        if (danger) return { type:danger.warn?'warn':'no', emoji:danger.warn?'⚠️':'❌', verdict:danger.warn?'Use With Caution':'Not Recommended', tip:danger.tip, cards:danger.cards };
+        const key = `${p1}+${p2}`, keyRev = `${p2}+${p1}`;
+        const safe = safePairs[key] || safePairs[keyRev];
+        if (safe) return { type:'yes', emoji:'✅', verdict:'Perfect Match', tip:safe.tip, cards:safe.cards };
+        return { type:'yes', emoji:'✅', verdict:'Generally Compatible', tip:'No known interactions — your skin will love this.', cards:[{icon:'🌿',title:'Safe to Layer',text:'No pH conflicts or irritation concerns.'},{icon:'💡',title:'Pro Tip',text:'Thin serums first, thicker creams after.'}] };
+    }
+    function checkCompatibility() {
+        const p1 = document.getElementById('prod1').value, p2 = document.getElementById('prod2').value;
+        const box = document.getElementById('resultBox');
+        if (!p1 || !p2) { showToast('⚠ Select both ingredients'); return; }
+        box.classList.remove('visible');
+        const data = getPairData(p1, p2);
+        const cls = data.type === 'yes' ? 'safe-bg' : data.type === 'warn' ? 'warning-bg' : 'danger-bg';
+        const icons = { yes:'✅', warn:'⚠️', no:'❌' };
+        document.getElementById('resultTitle2').innerHTML = `${icons[data.type]} ${data.verdict}`;
+        document.getElementById('resultText').innerHTML = data.tip;
+        box.className = `result-area ${cls}`;
+        requestAnimationFrame(() => requestAnimationFrame(() => box.classList.add('visible')));
+    }
+    function checkWillItWork() {
+        const p1 = document.getElementById('prod1').value, p2 = document.getElementById('prod2').value;
+        if (!p1 || !p2) { showToast('⚠ Select both ingredients first!'); return; }
+        const data = getPairData(p1, p2);
+        const n1 = ingredientNames[p1] || p1, n2 = ingredientNames[p2] || p2;
+        document.getElementById('wiwEmoji').textContent = data.emoji;
+        const pill = document.getElementById('wiwPill');
+        pill.textContent = data.verdict; pill.className = `wiw-verdict-pill ${data.type}`;
+        document.getElementById('wiwComboNames').innerHTML = `<em>${n1}</em> + <em>${n2}</em>`;
+        const tipEl = document.getElementById('wiwTip');
+        tipEl.textContent = data.tip; tipEl.className = `wiw-tip ${data.type}`;
+        const barColors = { yes:'linear-gradient(to right, #10b981, #34d399)', warn:'linear-gradient(to right, var(--gold), var(--peach))', no:'linear-gradient(to right, var(--rose), var(--pink-400))' };
+        document.getElementById('wiwModal').style.setProperty('--wiw-bar', barColors[data.type]);
+        document.getElementById('wiwCards').innerHTML = (data.cards||[]).map(c => `<div class="wiw-card"><div class="wiw-card-icon">${c.icon}</div><div class="wiw-card-title">${c.title}</div><div class="wiw-card-text">${c.text}</div></div>`).join('');
+        document.getElementById('wiwOverlay').classList.add('open');
+        document.body.style.overflow = 'hidden';
+    }
+    function closeWIWBtn() { document.getElementById('wiwOverlay').classList.remove('open'); document.body.style.overflow = ''; }
+    function closeWIW(e) { if (e.target === document.getElementById('wiwOverlay')) closeWIWBtn(); }
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeWIWBtn(); });
+
+    /* ── RITUAL ── */
+    const ritualSection = document.getElementById('ritualSection');
+    const amPanel = document.getElementById('amPanel'), pmPanel = document.getElementById('pmPanel');
+    const hintText = document.getElementById('hintText');
+    ritualSection.addEventListener('mouseenter', () => {
+        ritualSection.classList.add('pm-active');
+        amPanel.classList.remove('show'); pmPanel.classList.add('show');
+        hintText.textContent = 'HOVER OFF TO RETURN TO MORNING RITUAL';
+    });
+    ritualSection.addEventListener('mouseleave', () => {
+        ritualSection.classList.remove('pm-active');
+        pmPanel.classList.remove('show'); amPanel.classList.add('show');
+        hintText.textContent = 'HOVER TO SWITCH TO NIGHT RITUAL';
+    });
+    /* Mobile ritual toggle */
+    ritualSection.addEventListener('click', function() {
+        if (window.matchMedia('(hover: none)').matches) {
+            const isPm = ritualSection.classList.contains('pm-active');
+            ritualSection.classList.toggle('pm-active');
+            amPanel.classList.toggle('show', isPm); pmPanel.classList.toggle('show', !isPm);
+            hintText.textContent = isPm ? 'TAP TO SWITCH TO NIGHT RITUAL' : 'TAP TO RETURN TO MORNING RITUAL';
+        }
+    });
+
+    /* ── ROUTINE WIDGET ── */
+    const hr = new Date().getHours();
+    const widget = document.getElementById('routineWidget');
+    const wLabel = document.getElementById('widgetLabel'), wSub = document.getElementById('widgetSub');
+    if (hr >= 6 && hr < 18) { wLabel.innerHTML = '☀️ MORNING GLOW'; wLabel.style.color = 'var(--gold)'; wSub.textContent = 'Time for your AM ritual'; widget.style.borderColor = 'rgba(212,169,106,0.3)'; }
+    else { wLabel.innerHTML = '🌙 NIGHT REPAIR'; wLabel.style.color = 'var(--mauve-light)'; wSub.textContent = 'Begin your PM recovery ritual'; widget.style.borderColor = 'rgba(125,79,107,0.3)'; }
+    setTimeout(() => widget.classList.add('visible'), 2200);
+
+    /* ── BUBBLES ── */
+    const bubbles = [
+        { label:'Zinc',     desc:'Soothing',   size:125, top:'8%',  left:'5%',  delay:'0s' },
+        { label:'Peptides', desc:'Anti-Aging', size:160, bottom:'5%', right:'5%', delay:'1.2s' },
+        { label:'Cica',     desc:'Calming',    size:110, top:'42%', right:'28%', delay:'2s' },
+        { label:'Retinol',  desc:'Renewing',   size:140, top:'5%',  right:'8%', delay:'0.6s' },
+        { label:'HA',       desc:'Hydrating',  size:100, bottom:'18%', left:'18%', delay:'1.8s' },
+    ];
+    const bField = document.getElementById('bubbleField');
+    bubbles.forEach(b => {
+        const s = [`width:${b.size}px;height:${b.size}px;animation-delay:${b.delay};`];
+        if(b.top) s.push(`top:${b.top};`); if(b.bottom) s.push(`bottom:${b.bottom};`);
+        if(b.left) s.push(`left:${b.left};`); if(b.right) s.push(`right:${b.right};`);
+        bField.innerHTML += `<div class="bubble" style="${s.join('')}"><b>${b.label}</b><small>${b.desc}</small></div>`;
+    });
+
+    /* ── SCROLL REVEAL ── */
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('visible'); observer.unobserve(e.target); } });
+    }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    /* ── Update hint for touch ── */
+    if (window.matchMedia('(hover: none)').matches) {
+        document.getElementById('hintText').textContent = 'TAP TO SWITCH TO NIGHT RITUAL';
+    }
+    /* ── NEWSLETTER ── */
+function subscribeNewsletter() {
+    const emailInput = document.getElementById('newsletterEmail');
+    const msg = document.getElementById('newsletterMsg');
+    const email = emailInput.value.trim();
+    if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        msg.style.color = 'var(--rose)';
+        msg.textContent = '⚠ Please enter a valid email address.';
+        msg.style.display = 'block';
+        return;
+    }
+    msg.style.color = '#10b981';
+    msg.textContent = '✓ You\'re on the list! Welcome to the Glow Club 🌹';
+    msg.style.display = 'block';
+    emailInput.value = '';
+    showToast('✓ Subscribed to Glow Club!');
+    setTimeout(() => { msg.style.display = 'none'; }, 5000);
+}
+    </script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login / Signup</title>
+<link rel="stylesheet" href="Styles/Login.css">
+</head>
+<body>
+
+<div class="container" id="container">
+
+  <!-- Sign In -->
+  <div class="form-container sign-in">
+    <form>
+      <h2>Sign In</h2>
+      <input type="email" placeholder="Email">
+      <input type="password" placeholder="Password">
+      <button type="button">Login</button>
+    </form>
+  </div>
+
+  <!-- Sign Up -->
+  <div class="form-container sign-up">
+    <form>
+      <h2>Sign Up</h2>
+      <input type="text" placeholder="Name">
+      <input type="email" placeholder="Email">
+      <input type="password" placeholder="Password">
+      <button type="button">Register</button>
+    </form>
+  </div>
+
+  <!-- Overlay -->
+  <div class="overlay">
+    <div class="overlay-panel">
+      <h2 id="title">Hello, Friend!</h2>
+      <p id="text">Register with your details</p>
+      <button id="toggle">Sign Up</button>
+    </div>
+  </div>
+
+</div>
+
+<script>
+const container = document.getElementById("container");
+const toggleBtn = document.getElementById("toggle");
+const title = document.getElementById("title");
+const text = document.getElementById("text");
+
+// Selecting both buttons
+const loginBtn = document.querySelector(".sign-in button");
+const signUpBtn = document.querySelector(".sign-up button");
+
+let isLogin = true;
+
+// Alert for Sign In
+loginBtn.addEventListener("click", () => {
+    alert("You have logged in successfully!");
+});
+
+// Alert for Sign Up
+signUpBtn.addEventListener("click", () => {
+    alert("You have registered successfully!");
+});
+
+toggleBtn.addEventListener("click", () => {
+  container.classList.toggle("active");
+
+  if(isLogin){
+    toggleBtn.innerText = "Sign In";
+    title.innerText = "Welcome Back!";
+    text.innerText = "Already have account?";
+    isLogin = false;
+  } else {
+    toggleBtn.innerText = "Sign Up";
+    title.innerText = "Hello, Friend!";
+    text.innerText = "Register with your details";
+    isLogin = true;
+  }
+});
+</script>
+
+</body>
+</html>
